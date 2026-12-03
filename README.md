@@ -1,62 +1,134 @@
-<h1 align="center">Hi, I'm Sumit Tiware</h1>
-<h3 align="center">Software Developer</h3>
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Sumit+%F0%9F%91%8B;Backend+Engineer+%40+Plotline+%F0%9F%9A%80;I+make+Kafka+go+brrr+(99K+sends%2Fs)+%E2%9A%A1;Teaching+LLMs+to+behave+in+production+%F0%9F%A4%96;Ex-Flutter+dev.+I+still+dream+in+widgets." alt="Typing intro" />
 
-- 🌱 Former App Developer, transitioning to Backend
-
-- 💬 Ask me about **Flutter, Android, Firebase, Java, Django, API, Nodejs**
-
-- 📝 I have written couple of articles on [GFG](https://auth.geeksforgeeks.org/user/sumitgtiware/articles)
-
-- 📫 How to reach me **tiwaresumit143@gmail.com**
-
-- 📄 Know about my experiences [here](https://drive.google.com/file/d/1U2643gJ7l0wr8cfkyW-CHpb7475eOAZ6/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sumit-g-tiware-b0b5a81a3" target="blank"><img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="sumit-g-tiware-b0b5a81a3" height="40" width="40" /></a>
-<a href="https://instagram.com/sumit_tiware_" target="blank"><img align="center" src="https://skillicons.dev/icons?i=instagram" alt="sumit_tiware_" height="40" width="40" /></a>
-<a href="https://www.hackerrank.com/Sumit_Tiware" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="Sumit_Tiware" height="40" width="40" /></a>
-<a href="https://www.leetcode.com/justanotaku" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sumit_tiware_" height="40" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/justanotaku/practice" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="justanotaku/practice" height="40" width="40" /></a>
+<p>
+  <a href="https://sumittiware.netlify.app"><img src="https://img.shields.io/badge/Portfolio-sumittiware.netlify.app-0e75b6?style=flat&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Bengaluru%20%F0%9F%87%AE%F0%9F%87%B3-orange?style=flat" alt="Bengaluru" />
+  <img src="https://komarev.com/ghpvc/?username=sumittiware&label=Visitors%20who%20got%20lost%20here&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
-<h2 align="left">Languages & Frameworks :</h2>
+</div>
+
+---
+
+### 🧑‍💻 `whoami`
+
+```go
+type Engineer struct {
+    Name     string
+    Role     string
+    Now      string
+    Before   []string
+    Loves    []string
+    PastLife string
+    FunFact  string
+}
+
+sumit := Engineer{
+    Name:     "Sumit Tiware",
+    Role:     "Backend Engineer 🛠️ (3+ years)",
+    Now:      "Software Engineer 2 @ Plotline: pushing notifications at ~99K/sec",
+    Before:   []string{"Allen Digital", "Alippo"},
+    Loves:    []string{"Distributed systems", "Event-driven everything", "LLM platforms", "Go"},
+    PastLife: "Flutter & Android dev",
+    FunFact:  "My LeetCode handle is 'justanotaku', and yes, it's accurate 🍥",
+}
+```
+
+---
+
+### 🏆 Things I've Shipped (and am weirdly proud of)
+
+- 🤖 **AI doubt-resolution platform** serving **1M+ requests/day**, with automated resolution climbing from **50% → 98%**
+- 💸 **LLM orchestration layer** across frontier and in-house models that cut inference cost by **~55%**, with zero downtime
+- ⚡ **Kafka push-notification pipeline** rewritten in Go for **4.8× throughput**: 10M notifications in under 2 minutes
+- 🔥 Swapped Redis SSE polling for event-driven push and cut CPU usage by **94%** (the servers said thank you)
+- 🎬 Async **AI video-solution pipeline** (Vertex AI + ElevenLabs) that took video coverage from **2% → 24%**
+
+---
+
+### 🧪 Side Quests <sub>(currently in stealth mode 🥷)</sub>
+
+> These live in private repos for now. Ask nicely and I might show you a demo 👀
+
+| Project | The pitch | Status |
+|---|---|---|
+| 🧠 **Second Brain** | My memory is a cache with a 5-minute TTL, so I built a persistent one. It pulls in my notes and links and lets me ask them questions | ![Private](https://img.shields.io/badge/🔒-Private-555?style=flat-square) |
+| 📺 **hn-shorts-pipeline** | Hacker News goes in, bite-sized short videos come out. A fully automated pipeline for people who'd rather watch than scroll | ![Private](https://img.shields.io/badge/🔒-Private-555?style=flat-square) |
+| 📸 **NoteSnap** | Snap a photo of messy notes and get back clean, searchable digital ones. My handwriting finally has a translator | ![Private](https://img.shields.io/badge/🔒-Private-555?style=flat-square) |
+
+---
+
+### 🧰 My Toolbox
+
+**Languages**
+
 <p align="left">
-  <a href="https://www.dart.dev" target="_blank"> <img src="https://skillicons.dev/icons?i=dart" height="40" width="40"/> </a> 
-  <a href="https://www.w3schools.com/cpp" target="_blank">  <img src="https://skillicons.dev/icons?i=cpp" height="40" width="40"/> </a> 
-  <a href="https://www.kotlinlang.org" target="_blank">  <img src="https://skillicons.dev/icons?i=kotlin" height="40" width="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://skillicons.dev/icons?i=js" height="40" width="40"/>  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/TypeScript" target="_blank"> <img src="https://skillicons.dev/icons?i=ts" height="40" width="40"/>  </a> 
-  <a href="https://go.dev" target="_blank"> <img src="https://skillicons.dev/icons?i=go" height="40" width="40"/> </a>  
-  <a href="https://www.python.org" target="_blank"> <img src="https://skillicons.dev/icons?i=py" height="40" width="40"/> </a>
-  <a href="https://www.soliditylang.org" target="_blank"> <img src="https://skillicons.dev/icons?i=solidity" height="45" width="40"/> </a>
-  <a href="https://nodejs.org" target="_blank"> <img src="https://skillicons.dev/icons?i=nodejs" height="40" width="40"/> </a>
-  <a href="https://www.w3.org/html" target="_blank"> <img src="https://skillicons.dev/icons?i=html" height="45" width="40"/> </a> 
-  <a href="https://www.w3schools.com/css" target="_blank"> <img src="https://skillicons.dev/icons?i=css" height="40" width="40"/> </a> 
+  <img src="https://skillicons.dev/icons?i=go,py,java,ts,js,cpp,dart&perline=10" alt="languages" />
 </p>
 
-<h2 align="left">Frameworks & Libraries:</h2>
-  <a href="https://flutter.com" target="_blank">  <img src="https://skillicons.dev/icons?i=flutter" height="40" width="40"/> </a>
-  <a href="https://www.djangoproject.com" target="_blank"> <img src="https://skillicons.dev/icons?i=django" height="40" width="40"/> </a> 
-  <a href="https://expressjs.com" target="_blank"> <img src="https://skillicons.dev/icons?i=express" height="40" width="40"/> </a> 
-  <a href="https://getbootstrap.com" target="_blank"> <img src="https://skillicons.dev/icons?i=bootstrap" height="40" width="40"/> </a> 
-  <a href="https://reactjs.org" target="_blank"> <img src="https://skillicons.dev/icons?i=react" height="40" width="40"/> </a> 
-  <a href="https://nextjs.org" target="_blank"> <img src="https://skillicons.dev/icons?i=nextjs" height="40" width="40"/> </a> 
-  
-<h2 align="left">Tools :</h2>
+**Frameworks**
+
 <p align="left">
-  <a href="https://developer.android.com/studio" target="_blank">  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" width="40"/> </a>
-  <a href="https://code.visualstudio.com/" target="_blank">  <img src="https://skillicons.dev/icons?i=vscode" height="40" width="40"/> </a>
-  <a href="https://git-scm.com" target="_blank">  <img src="https://skillicons.dev/icons?i=git" height="40" width="40"/> </a>
-  <a href="https://github.com" target="_blank">  <img src="https://skillicons.dev/icons?i=github" height="40" width="40"/> </a>
-  <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a> 
-  <a href="https://firebase.google.com" target="_blank"> <img src="https://skillicons.dev/icons?i=firebase" alt="firebase" width="40" height="40"/></a> 
-  <a href="https://mongodb.com" target="_blank"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/></a>
-  <a href="https://sqlite.org" target="_blank"> <img src="https://skillicons.dev/icons?i=sqlite" alt="sqlite" width="40" height="40"/></a>
+  <img src="https://skillicons.dev/icons?i=spring,django,fastapi,nodejs,flutter&perline=10" alt="frameworks" />
 </p>
 
-## My GitHub Stats
-![Sumit's GitHub stats](https://github-readme-stats.vercel.app/api?username=sumittiware&show_icons=true&theme=github_dark&hide_border=true)
+**Data & Messaging**
 
-<p align="left"><img src="https://komarev.com/ghpvc/?username=sumittiware&label=Profile%20views&color=0e75b6&style=flat" alt="sumittiware" /></p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mongodb,mysql,elasticsearch&perline=10" alt="data" />
+</p>
+
+**Cloud & Infra**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=gcp,aws,docker,kubernetes,git,github&perline=10" alt="infra" />
+</p>
+
+**AI / LLM**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Vertex AI" />
+  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/LiteLLM-6E40C9?style=for-the-badge" alt="LiteLLM" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+</p>
+
+---
+
+### 📊 Proof That I Actually Code
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sumittiware&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumittiware&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=sumittiware&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+### 🤝 Let's Connect
+
+<p align="left">
+  <a href="https://linkedin.com/in/sumit-g-tiware" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tiwaresumit143@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://sumittiware.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.leetcode.com/justanotaku" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/sumitgtiware/articles" target="_blank"><img src="https://img.shields.io/badge/GFG%20Articles-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+  <a href="https://instagram.com/sumit_tiware_" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
+---
+
+<div align="center">
+
+*"It's not a bug, it's an undocumented feature."* 🐛✨
+
+⭐ Thanks for stopping by! If something here looks cool, a star never hurts.
+
+</div>
