@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Sumit+%F0%9F%91%8B;Backend+Engineer+%40+Plotline+%F0%9F%9A%80;I+make+Kafka+go+brrr+(99K+sends%2Fs)+%E2%9A%A1;Teaching+LLMs+to+behave+in+production+%F0%9F%A4%96;Ex-Flutter+dev.+I+still+dream+in+widgets." alt="Typing intro" />
 
 <p>
-  <a href="https://sumittiware.netlify.app"><img src="https://img.shields.io/badge/Portfolio-sumittiware.netlify.app-0e75b6?style=flat&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://sumittiware.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sumittiware.vercel.app-0e75b6?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Bengaluru%20%F0%9F%87%AE%F0%9F%87%B3-orange?style=flat" alt="Bengaluru" />
   <img src="https://komarev.com/ghpvc/?username=sumittiware&label=Visitors%20who%20got%20lost%20here&color=0e75b6&style=flat" alt="profile views" />
 </p>
@@ -120,7 +120,7 @@ sumit := Engineer{
 <p align="left">
   <a href="https://linkedin.com/in/sumit-g-tiware" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:tiwaresumit143@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://sumittiware.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://sumittiware.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.leetcode.com/justanotaku" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://auth.geeksforgeeks.org/user/sumitgtiware/articles" target="_blank"><img src="https://img.shields.io/badge/GFG%20Articles-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
   <a href="https://instagram.com/sumit_tiware_" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
