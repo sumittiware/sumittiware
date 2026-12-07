@@ -55,7 +55,7 @@ sumit := Engineer{
 | Project | The pitch | Status |
 |---|---|---|
 | 🧠 **Second Brain** | My memory is a cache with a 5-minute TTL, so I built a persistent one. It pulls in my notes and links and lets me ask them questions | ![Private](https://img.shields.io/badge/🔒-Private-555?style=flat-square) |
-| 📺 **hn-shorts-pipeline** | Hacker News goes in, bite-sized short videos come out. A fully automated pipeline for people who'd rather watch than scroll | ![Private](https://img.shields.io/badge/🔒-Private-555?style=flat-square) |
+| 📺 **hn-shorts-pipeline** | Hacker News goes in, bite-sized short videos come out. A fully automated pipeline for people who'd rather watch than scroll. 📲 [Watch it on Instagram · @stackoverflowing.ai](https://www.instagram.com/stackoverflowing.ai/) | ![Private](https://img.shields.io/badge/🔒-Private-555?style=flat-square) |
 | 📸 **NoteSnap** | Snap a photo of messy notes and get back clean, searchable digital ones. My handwriting finally has a translator | ![Private](https://img.shields.io/badge/🔒-Private-555?style=flat-square) |
 
 ---
